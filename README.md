@@ -1,4 +1,8 @@
 ## Hi, I'm Katja!
+
+Welcome to my corner of GitHub! I'm a student at the University of British Columbia, in Vancouver, BC, studying Computer Science with a specialization in Artificial Intelligence.
+
+In my free time, I enjoy skiing, bouldering, DJing in my bedroom, and trying out all sorts of new hobbies!
 <!--
 **katjarj/katjarj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
